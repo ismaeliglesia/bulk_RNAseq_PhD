@@ -1,0 +1,5 @@
+RESULTS/
+star_index/
+*.fastq.gz
+*.bam
+*.bai

@@ -1,0 +1,10 @@
+name: rnaseq
+channels: [conda-forge, bioconda]
+dependencies:
+  - star=2.7.11b
+  - fastqc=0.12.1
+  - trim-galore=0.6.10
+  - cutadapt=4.9
+  - multiqc=1.25
+  - samtools=1.21
+  - curl
